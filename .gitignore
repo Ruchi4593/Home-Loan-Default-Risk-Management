@@ -1,0 +1,39 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Dataset files
+*.csv
+*.parquet
+*.zip
+
+# Processed data and large arrays
+*.npy
+*.npz
+
+# Trained models
+*.joblib
+*.pkl
+*.pickle
+*.h5
+*.keras
+*.model
+
+# Temporary files
+*.log
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Environment variables and secrets
+.env
